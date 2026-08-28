@@ -1,0 +1,14 @@
+{
+  "city": null,
+  "update_interval": 1,
+  "weather_refresh_seconds": 600,
+  "news_refresh_seconds": 900,
+  "news_count": 5,
+  "news_source": "hackernews",
+  "cpu_history_length": 40,
+  "request_timeout": 6,
+  "request_retries": 2,
+  "show_weather": true,
+  "show_news": true,
+  "log_file": "dashboard.log"
+}
